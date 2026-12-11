@@ -77,6 +77,7 @@ for path in sorted(ROOT.glob('*.html')):
     parser = Content(); parser.feed(html)
     content = re.sub(r'\n[ \t]+','\n',''.join(parser.parts))
     content = re.sub(r'\n{3,}', '\n\n', content).strip()
+    content = '\n'.join(line.rstrip() for line in content.splitlines())
     md = path.with_suffix('.md')
     # Contact details remain explicit even though the submission form is omitted.
     if path.name == 'contact.html': content += '\n\nEmail: matthewschardt@schardtindustries.com\n\nPhone: +1 412 720 7144\n\nRequest a quote using the form at ' + BASE + path.name

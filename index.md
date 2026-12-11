@@ -1,20 +1,20 @@
 INDEPENDENT SOFTWARE & DEVELOPMENT
 
-# Complex work. Clear solutions. 
+# Complex work. Clear solutions.
 
 Purpose-built software for the people moving your business forward. From the field to the office, we connect the work that matters.
 
-Let’s build something 
+Let’s build something
 
 [Open page](https://schardtindustries.com/contact.html)
 
-Explore our work 
+Explore our work
 
 [Open page](https://schardtindustries.com/#work)
 
 STRATEGY /  ENGINEERING /  DELIVERY
 
-BUILT AROUND YOUR OPERATIONS Web platforms Mobile applications Internal tools Connected systems  
+BUILT AROUND YOUR OPERATIONS Web platforms Mobile applications Internal tools Connected systems
 
 01 / SELECTED WORK
 
@@ -22,9 +22,9 @@ BUILT AROUND YOUR OPERATIONS Web platforms Mobile applications Internal tools Co
 
 Our products and client tools bring people, processes, and information together.
 
-CONNECTED OPERATIONS 
+CONNECTED OPERATIONS
 
-WEB DESKTOP MOBILE KIOSK 
+WEB DESKTOP MOBILE KIOSK
 
 OPERATIONS PLATFORM
 
@@ -34,7 +34,7 @@ Web platform live and accepting clients. Ship-ready kiosks and in-stock telemati
 
 [Open page](https://schardtindustries.com/destrier-os.html)
 
-PEOPLE. PROCESSES. CONNECTED. 
+PEOPLE. PROCESSES. CONNECTED.
 
 CLIENT SOFTWARE
 
@@ -44,7 +44,7 @@ Practical tools for workforce scheduling, communication, and daily operations.
 
 [Open page](https://schardtindustries.com/kws-employee.html)
 
-TECHNOLOGY WITH PURPOSE 
+TECHNOLOGY WITH PURPOSE
 
 MOBILE APPLICATION
 
@@ -78,23 +78,23 @@ Explore our expertise ↗
 
 [Open page](https://schardtindustries.com/services.html)
 
-01 / 
+01 /
 
 ### Operational software
 
 Employee portals, dashboards, and internal tools designed around how your team actually works.
 
-02 / 
+02 /
 
 ### Web & mobile products
 
 Connected experiences across browsers, iOS, and Android, from the first prototype to store delivery.
 
-03 / 
+03 /
 
 ### Architecture & integration
 
-Thoughtful system design, connected data, and scoped improvements to the tools you already use.
+SQL and self-managed databases, connected systems, and offline data that syncs in the background when connectivity returns.
 
 03 / HOW WE WORK
 
@@ -104,19 +104,19 @@ Meet Schardt Industries ↗
 
 [Open page](https://schardtindustries.com/about.html)
 
-01 
+01
 
 ### Understand the work
 
 Get close to your workflows, constraints, and people. Define a focused scope and a shared direction.
 
-02 
+02
 
 ### Build with you
 
 Working software in small increments, regular checkpoints, and clear communication throughout.
 
-03 
+03
 
 ### Deliver & keep improving
 
@@ -124,7 +124,7 @@ Deployment, onboarding, and ongoing support to help your software keep pace with
 
 LET’S MAKE THE NEXT THING WORK BETTER.
 
-## Have a challenge? Let’s engineer the solution. 
+## Have a challenge? Let’s engineer the solution.
 
 Start a conversation ↗
 

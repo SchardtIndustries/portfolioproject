@@ -8,7 +8,7 @@ Phone: 412 720 7144
 
 [Open page](tel:+14127207144)
 
-Email:  matthewschardt@schardtindustries.com 
+Email:  matthewschardt@schardtindustries.com
 
 [Open page](mailto:matthewschardt@schardtindustries.com)
 
@@ -20,7 +20,7 @@ Add to Contacts
 
 [Open page](https://schardtindustries.com/matthew-schardt.vcf)
 
-Download vCard (.vcf) 
+Download vCard (.vcf)
 
 [Open page](https://schardtindustries.com/matthew-schardt.vcf)
 

@@ -2,13 +2,13 @@
 
 [Open page](https://schardtindustries.com/index.html#work)
 
-Available now  Free & open source  Ubuntu  
+Available now  Free & open source  Ubuntu
 
 # Ledger Calendar
 
 Your paydays, bills, and plans. One personal budgeting calendar.
 
-I created Ledger Calendar for personal use and released it as a free, open-source budgeting tool. It brings the timing of everyday money into view, so you can plan around what comes in, what goes out, and what you’re working toward. 
+I created Ledger Calendar for personal use and released it as a free, open-source budgeting tool. It brings the timing of everyday money into view, so you can plan around what comes in, what goes out, and what you’re working toward.
 
 View on GitHub
 
@@ -38,7 +38,7 @@ Keep a manual history of account balances, with your records stored locally.
 
 ## Runs on your computer
 
-Ledger Calendar runs on Ubuntu, opens in your browser, and stores your data in a local SQLite database. It uses Python’s standard library, with no extra packages to install. Account balances are entered manually. 
+Ledger Calendar runs on Ubuntu, opens in your browser, and stores your data in a local SQLite database. It uses Python’s standard library, with no extra packages to install. Account balances are entered manually.
 
 ## Get started
 
@@ -46,9 +46,9 @@ Ledger Calendar runs on Ubuntu, opens in your browser, and stores your data in a
 
 [Open page](https://github.com/SchardtIndustries/ledger-calendar)
 
-. 
-- On Ubuntu with Python 3.10 or newer, open a terminal in the project folder. 
-- Run ./run.sh to launch the app in your browser.  
+.
+- On Ubuntu with Python 3.10 or newer, open a terminal in the project folder.
+- Run ./run.sh to launch the app in your browser.
 
 See the README
 
