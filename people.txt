@@ -1,0 +1,28 @@
+/* TEAM */
+Company: Schardt Industries
+Founder and Software Developer: Matthew Schardt
+Contact: matthewschardt@schardtindustries.com
+Phone: +1 412 720 7144
+Website: https://schardtindustries.com/
+GitHub: https://github.com/SchardtIndustries
+LinkedIn: https://www.linkedin.com/in/matthew-schardt/
+
+/* SITE */
+Language: English
+Standards: HTML5, CSS, JavaScript
+Typography: Inter, with system sans-serif fallbacks
+Hosting: Netlify
+Source control: Git
+Brand: Graphite black, metallic silver, and red
+
+/* PRODUCTS */
+DestrierOS: Web live and accepting clients; kiosks ship-ready; telematics devices in stock; mobile and desktop in internal alpha UAT.
+Recovery Companion™: Mobile recovery support application.
+KWS Employee Portal: Client workforce and operational tools.
+Simon Scheduler: Family scheduling and shared chores.
+Ledger Calendar: Free, open-source personal budgeting for Ubuntu.
+
+/* DISCOVERY */
+AI index: https://schardtindustries.com/llms.txt
+Crawler directives: https://schardtindustries.com/robots.txt
+Security contact: https://schardtindustries.com/.well-known/security.txt

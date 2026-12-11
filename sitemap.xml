@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://schardtindustries.com/</loc></url>
   <url><loc>https://schardtindustries.com/about.html</loc></url>
-  <url><loc>https://schardtindustries.com/contact.html</loc></url>
-  <url><loc>https://schardtindustries.com/tap.html</loc></url>
-  <url><loc>https://schardtindustries.com/recovery-companion.html</loc></url>
-  <url><loc>https://schardtindustries.com/destrier-os.html</loc></url>
   <url><loc>https://schardtindustries.com/careers.html</loc></url>
+  <url><loc>https://schardtindustries.com/contact.html</loc></url>
+  <url><loc>https://schardtindustries.com/destrier-os.html</loc></url>
+  <url><loc>https://schardtindustries.com/</loc></url>
+  <url><loc>https://schardtindustries.com/kws-employee.html</loc></url>
   <url><loc>https://schardtindustries.com/ledger-calendar.html</loc></url>
+  <url><loc>https://schardtindustries.com/recovery-companion.html</loc></url>
+  <url><loc>https://schardtindustries.com/recovery_companion_policies.html</loc></url>
+  <url><loc>https://schardtindustries.com/services.html</loc></url>
+  <url><loc>https://schardtindustries.com/simon-scheduler.html</loc></url>
+  <url><loc>https://schardtindustries.com/tap.html</loc></url>
 </urlset>

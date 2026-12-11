@@ -1,0 +1,12 @@
+{
+  "name": "Schardt Industries",
+  "short_name": "Schardt",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    {"src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

@@ -1,0 +1,897 @@
+# Schardt Industries
+
+> Schardt Industries designs and develops custom operational software, internal tools, web platforms, and mobile applications. Founded by Matthew Schardt.
+
+Base URL: https://schardtindustries.com/
+
+Contact: matthewschardt@schardtindustries.com | +1 412 720 7144.
+Project scope, pricing, and timelines are established through direct consultation. Product platforms and release status vary; consult the individual product pages for current details.
+
+## Company and services
+- [About — Schardt Industries](https://schardtindustries.com/about.md): Meet Schardt Industries and founder Matthew Schardt, building DestrierOS, mobile apps, and free open-source tools with privacy by default.
+- [Careers — Schardt Industries](https://schardtindustries.com/careers.md): Explore open positions with Schardt Industries and DestrierOS. Search opportunities, view job details, and apply online with your résumé.
+- [Request a Quote — Schardt Industries](https://schardtindustries.com/contact.md): Request a project quote from Schardt Industries for custom internal tools, employee portals, and mobile apps.
+- [Schardt Industries — Software Built for Real Work](https://schardtindustries.com/index.md): Schardt Industries designs and builds custom internal tools and apps for teams that need real-world, operational software.
+- [Services & Process — Schardt Industries](https://schardtindustries.com/services.md): Custom internal tools, employee portals, and mobile apps from Schardt Industries, plus an overview of how projects work from first contact to deployment.
+- [Save Contact — Matthew Schardt](https://schardtindustries.com/tap.md): Save Matthew Schardt from Schardt Industries to your contacts on iOS or Android.
+
+## Products and client tools
+- [DestrierOS — Schardt Industries](https://schardtindustries.com/destrier-os.md): DestrierOS by Schardt Industries connects field operations, CRM, fleet, workforce, inventory, finance, and documents across a live web platform accepting clients, ship-ready kiosks, and in-stock telematics devices. Mobile and desktop are in internal alpha UAT.
+- [KWS Employee Portal — Schardt Industries](https://schardtindustries.com/kws-employee.md): The KWS Employee Portal is an internal workforce management app built by Schardt Industries for Killion & Sons Well Service, streamlining scheduling, safety paperwork, and incident reporting.
+- [Ledger Calendar — Schardt Industries](https://schardtindustries.com/ledger-calendar.md): Ledger Calendar is a free, open-source personal budgeting tool by Matthew Schardt. Plan paychecks, bills, spending, debt, and savings locally on Ubuntu.
+- [Recovery Companion™ — Schardt Industries](https://schardtindustries.com/recovery-companion.md): Recovery Companion™ is a mobile app by Schardt Industries that supports people in addiction recovery with meeting search, sobriety tracking, tools, and community.
+- [Recovery Companion™ — Privacy, Terms & Support](https://schardtindustries.com/recovery_companion_policies.md): Support resources, privacy policy, and terms of use for the Recovery Companion™ mobile app by Schardt Industries.
+- [Simon Scheduler — Schardt Industries](https://schardtindustries.com/simon-scheduler.md): Simon Scheduler is a live web app for family scheduling, shared chores, and household coordination, with mobile apps coming soon.
+
+## Site information
+- [People and credits](https://schardtindustries.com/humans.txt): Company founder, public contact details, and website technologies.
+- [AI discovery](https://schardtindustries.com/ai.txt): Pointers to the machine-readable site content.
+- [Crawler directives](https://schardtindustries.com/robots.txt): Public crawling configuration and sitemap location.
+- [Security contact](https://schardtindustries.com/.well-known/security.txt): Where to report a security concern.
+- [XML sitemap](https://schardtindustries.com/sitemap.xml): Public website URLs.
+
+
+# About Schardt Industries
+
+Schardt Industries is an independent software studio led by Matthew Schardt. We build operational platforms, custom tools, mobile apps, and free open-source software for the needs of businesses and individuals. The work combines experience in field operations with hands-on software engineering. 
+
+Today, that work spans DestrierOS
+
+[Open page](https://schardtindustries.com/destrier-os.html)
+
+for connected business and field operations, apps for recovery and household coordination, and Ledger Calendar
+
+[Open page](https://schardtindustries.com/ledger-calendar.html)
+
+for personal budgeting. From a company’s daily workflows to someone’s monthly bills, the aim is the same: make important information easier to manage and act on. 
+
+Schardt Industries handles product design, architecture, development, deployment, and ongoing improvement. Projects are built around practical needs, with an emphasis on clear workflows, maintainability, and respect for the people using them. 
+
+## About the founder
+
+I’m Matthew Schardt, a project manager in the energy sector and a software developer. My background includes coordinating field operations, safety requirements, and tight schedules—work where small details matter and systems have to hold up in the real world. Those same principles guide how I design and build software. 
+
+I also completed the Full Stack Developer Program at Carnegie Mellon University, where I strengthened my engineering foundations and modern development practices. Schardt Industries is where that formal training meets years of hands-on operations experience. 
+
+## What we’re building
+
+-  DestrierOS
+
+[Open page](https://schardtindustries.com/destrier-os.html)
+
+— A connected operations platform bringing customers, dispatch, work orders, fleet, workforce, inventory, finance, and documents into one workspace. The web platform is fully live and accepting clients, the mobile and desktop applications are in internal alpha UAT, and the time-clock kiosks are ship-ready. Telematics devices are in stock.  
+-  Ledger Calendar
+
+[Open page](https://schardtindustries.com/ledger-calendar.html)
+
+— A free, open-source budgeting tool I created for personal use and released for others. It brings paychecks, bills, spending, debt, and savings goals into a calendar, running locally on Ubuntu with data stored on your computer.  
+-  Recovery Companion™
+
+[Open page](https://schardtindustries.com/recovery-companion.html)
+
+— Available on iOS and Android, with meeting search, sobriety tracking, craving-management tools, and community features to support people in addiction recovery.  
+-  Simon Scheduler
+
+[Open page](https://schardtindustries.com/simon-scheduler.html)
+
+— A live web app for shared family calendars, chores, shopping lists, and household coordination. Native mobile apps are planned.  
+-  KWS Employee Portal
+
+[Open page](https://schardtindustries.com/kws-employee.html)
+
+— A custom workforce management platform for Killion & Sons Well Service, supporting scheduling, safety paperwork, incident reporting, and employee resources.   
+
+Whether it’s a new internal tool, an operations dashboard, or a public-facing app, I approach each project with the same mindset: understand the real constraints, design a clear workflow, and ship software that people actually want to use. 
+
+## Mission & Values
+
+Schardt Industries was founded with a simple belief: software should make life easier, not more complicated. The studio exists to build tools that meaningfully improve how people work and live, without exploiting their data or forcing them into bloated systems they don’t need. 
+
+The mission is to create clear, reliable, purpose-built software that helps people accomplish difficult tasks more easily—whether that’s coordinating operations with DestrierOS, planning personal finances with Ledger Calendar, or finding support through Recovery Companion™. Every project is guided by a commitment to transparency, respect for user privacy, and a deep understanding of real-world challenges. 
+
+### Core Values
+
+-  Simplicity with purpose — Software should solve real problems and make hard tasks easier, not bury users in unnecessary layers or complexity.  
+-  Privacy by default — Schardt Industries does not work with data brokers and does not design systems that exploit user information. None of our user data is used to train AI models. People deserve tools they can trust.  
+-  Honesty & transparency — Clear expectations, straightforward communication, and truthful conversations about scope, value, and feasibility.  
+-  Solution-based development — Every project begins with understanding the real workflow or challenge behind the request, ensuring that what gets built actually helps.  
+-  Sustainable results — Tools should be maintainable, reliable, and built for long-term use, not quick fixes that create problems down the road.  
+-  People-first software — Whether for field teams, office staff, or app users seeking support, the goal is always the same: make life better for the people using the tool.  
+-  A future-focused studio — Schardt Industries aims to grow into a transparent, people-centered development team working together to make technology more humane and more useful.
+
+---
+
+SCHARDT INDUSTRIES / CAREERS
+
+# Build what comes next.
+
+Real problems. Useful technology. People who make it happen.
+
+We’re a locally owned Pittsburgh-area software engineering company building DestrierOS and practical solutions for real businesses. Find your next opportunity as we grow.
+
+Get to know DestrierOS →
+
+[Open page](https://schardtindustries.com/destrier-os.html)
+
+## Open opportunities
+
+Find where you fit.
+
+Loading opportunities…
+
+Enable JavaScript to search openings and apply online. You can also email matthewschardt@schardtindustries.com
+
+[Open page](mailto:matthewschardt@schardtindustries.com)
+
+about current opportunities.
+
+## Growing with purpose.
+
+As Schardt Industries and DestrierOS grow, you’ll find new opportunities here across our teams. Check back for future openings.
+
+Schardt Industries · Solving real problems for real people.
+
+---
+
+# Request a Project Quote
+
+Tell me a bit about your team and what you’re trying to build. I’ll review your details and follow up with next steps, rough timelines, and pricing ranges.
+
+Email: matthewschardt@schardtindustries.com
+
+Phone: +1 412 720 7144
+
+Request a quote using the form at https://schardtindustries.com/contact.html
+
+---
+
+Web live · Accepting clients
+
+[Open page](https://schardtindustries.com/#current-status)
+
+Desktop · Internal alpha UAT
+
+[Open page](https://schardtindustries.com/#desktop)
+
+Mobile · Internal alpha UAT
+
+[Open page](https://schardtindustries.com/#mobile-field)
+
+Kiosks ship-ready
+
+[Open page](https://schardtindustries.com/#kiosk)
+
+Telematics devices in stock
+
+[Open page](https://schardtindustries.com/#fleet-signal)
+
+# DestrierOS
+
+One operating system for the office, the field, and the work between them.
+
+DestrierOS connects customer relationships, dispatch, work orders, fleet tracking, workforce, inventory, finance, documents, and compliance in one company workspace. The web command center brings the operation together, with native desktop, mobile, time-clock kiosks, and GPS hardware extending it to the places work happens. 
+
+Some companies have a workhorse. We're building you a War Horse. 
+
+Book a DestrierOS Demo
+
+[Open page](https://destrieros.com/#early-access)
+
+Explore the Platform
+
+[Open page](https://destrieros.com/platform)
+
+Built from the field by Schardt Industries.
+
+## Built from the field
+
+DestrierOS grew out of nine years in oil field operations, where critical work was scattered across spreadsheets, inboxes, paperwork apps, telematics portals, and phone reminders. Every handoff meant another chance to lose the context needed to finish the job. 
+
+After years of looking for a connected system, Schardt Industries founder Matthew Schardt went to Carnegie Mellon University to develop the technical skills to build it. The first lines of DestrierOS were written on an oil rig. The product remains self-funded while its founder continues working in the field, keeping development close to the conditions crews and operators face every day. 
+
+## Where DestrierOS stands today
+
+Product status reviewed December 11, 2026.
+
+### Web command center · Live & accepting clients
+
+The web platform is fully live and accepting clients. It connects CRM, communications, service, work orders, inventory, accounting, workforce, learning, documents, contracts, compliance, reporting, and administration. 
+
+### Fleet signal · Devices in stock
+
+Telematics devices are in stock. Teltonika hardware feeds real vehicle and device data into maps, trips, geofences, asset records, maintenance, and event review through a dedicated ingestion service. 
+
+### Native desktop · Internal alpha UAT
+
+The Linux desktop application is in internal alpha user acceptance testing (UAT). It brings the platform to local workstations, with offline upload queues and support for field-office workflows. Broader packaged releases remain subject to platform testing and release review. 
+
+### DestrierOS Field · Internal alpha UAT
+
+The native mobile app is in internal alpha user acceptance testing (UAT), with field workflows across customer records, work orders, forms, documents, inventory, scheduling, and reporting. Offline capture, sync recovery, and GPS-assisted work remain in real-device validation as web workflow parity develops. 
+
+### Time-clock kiosk · Ship-ready
+
+The time-clock and location-registry appliance has completed case design and packaging, with NFC credentials, Wi-Fi setup, organization pairing, sync, offline event replay, updates, and device administration. 
+
+The web platform is fully live and accepting clients. Kiosks are ship-ready, and telematics devices are in stock. Mobile and desktop applications are in internal alpha user acceptance testing (UAT). 
+
+## Follow the work from first call to closeout
+
+A customer request should carry its history into dispatch, field execution, review, and billing. DestrierOS keeps those records connected so each team can see what happened, what is missing, and who owns the next step. 
+
+- Start with the customer. Connect leads, contacts, quotes, messages, service requests, and account history. 
+- Plan and dispatch. Bring together work orders, crew schedules, vehicle locations, asset readiness, and required parts. 
+- Capture the work. Collect time, forms, photos, materials, documents, and signoff evidence from the field and shared terminals. 
+- Review and close. Check required evidence, approvals, invoice handoffs, job costs, and operational reporting.  
+
+## What the platform brings together
+
+### Customers & communications
+
+Leads, accounts, contacts, opportunities, quotes, forecasts, and customer history alongside connected business inboxes, chat, notifications, and record-linked conversations.
+
+### Service & work orders
+
+Request intake, dispatch queues, service deadlines, approvals, knowledge, assignments, and field execution with checklist, labor, material, photo, and signoff requirements.
+
+### Fleet & asset maintenance
+
+Live mapping, hardware telemetry, drivers, assets, trips, geofences, event investigations, maintenance records, downtime, and coaching evidence tied to operational work.
+
+### Inventory & purchasing
+
+Stock locations, reservations, transfers, counts, parts shortages, vendors, purchase orders, receiving, and cost evidence connected to work orders and finance review.
+
+### People, time & scheduling
+
+Employee records, onboarding, schedules, leave, time capture, kiosk punches, manager approvals, employee self-service, and reviewed payroll handoff evidence.
+
+### Forms, learning & safety
+
+Field forms, inspections, training assignments, assessments, certifications, and readiness records, with safety incidents and corrective actions connected to compliance work.
+
+### Finance & accounting
+
+Invoices, receivables, payables, expenses, customer-owned payment connections, reconciliation, job-cost review, closeout evidence, and accountant exports.
+
+### Documents & contracts
+
+Templates, document versions, approval routing, signature evidence, controlled sharing, contract records, obligations, renewals, and linked customer and job packets.
+
+### Compliance & reporting
+
+Controls, risk records, access reviews, audit evidence, operational dashboards, saved reports, scheduled delivery, and leadership metrics across departments.
+
+### Automation & administration
+
+Workflow rules, integration monitoring, scoped APIs and webhooks, company permissions, onboarding, subscription controls, support tools, and release oversight.
+
+Finance and contract workflows organize the records and approvals teams need; payment processing, payroll processing, and professional accounting or legal review remain with the customer's providers and advisers. 
+
+Explore the modules and their current coverage
+
+[Open page](https://destrieros.com/modules)
+
+## Designed for real operating conditions
+
+DestrierOS is built for industrial service businesses, fleet-heavy operations, distributed crews, and teams with demanding documentation and compliance needs. That means planning for changing schedules, missing parts, weak signal, shared terminals, and evidence that has to make it back to the office. 
+
+Mobile development focuses on retaining field work through connection loss and making sync conflicts visible. Sensitive actions require an online check when current permissions or provider confirmation are needed. Kiosk events and fleet signals return to the same company records used by dispatch, HR, and management. 
+
+Explore the operational problems DestrierOS addresses
+
+[Open page](https://destrieros.com/problems)
+
+## Access, evidence & engineering discipline
+
+Company-scoped records, role and workspace permissions, record-level controls, and audit history form the platform's access model. Documents, HR information, customer records, and fleet data stay connected to the people authorized to use them. 
+
+Development includes regression testing, recurring security and performance audits, accessibility checks, recovery planning, and release reviews. Mobile acceptance includes physical-device validation of workflows, permissions, offline behavior, and location policies. 
+
+Security and trust
+
+[Open page](https://destrieros.com/security)
+
+· How DestrierOS is built
+
+[Open page](https://destrieros.com/how-we-build)
+
+## What comes next
+
+The focus is now on proving complete operating workflows across the expanded platform: mobile field validation, desktop release readiness, customer onboarding and migration, cross-module acceptance, and continued production improvements. 
+
+Ongoing engineering strengthens offline recovery, document and approval reliability, performance, access controls, and infrastructure resilience. Customer rollout follows verified workflow and release readiness, with the public roadmap showing the broader direction. 
+
+View the DestrierOS roadmap
+
+[Open page](https://destrieros.com/roadmap)
+
+## Built by Schardt Industries
+
+Schardt Industries leads product strategy, architecture, engineering, interface design, database and permission design, hardware integration, deployment, and ongoing development. The work spans the web platform, native mobile and desktop applications, the kiosk appliance, and the fleet-ingestion service that connects physical devices to the operation. 
+
+## See your workflow in DestrierOS
+
+Start with the part of your operation that creates the most friction: dispatch, customer handoffs, fleet visibility, time capture, inventory, paperwork, or billing. A walkthrough can follow that work across the platform and show which capabilities fit your team today. 
+
+Book a DestrierOS Demo
+
+[Open page](https://destrieros.com/#early-access)
+
+View Pricing
+
+[Open page](https://destrieros.com/pricing)
+
+Contact Schardt Industries
+
+[Open page](https://schardtindustries.com/contact.html)
+
+---
+
+INDEPENDENT SOFTWARE & DEVELOPMENT
+
+# Complex work. Clear solutions. 
+
+Purpose-built software for the people moving your business forward. From the field to the office, we connect the work that matters.
+
+Let’s build something 
+
+[Open page](https://schardtindustries.com/contact.html)
+
+Explore our work 
+
+[Open page](https://schardtindustries.com/#work)
+
+STRATEGY /  ENGINEERING /  DELIVERY
+
+BUILT AROUND YOUR OPERATIONS Web platforms Mobile applications Internal tools Connected systems  
+
+01 / SELECTED WORK
+
+## Real problems. Working software.
+
+Our products and client tools bring people, processes, and information together.
+
+CONNECTED OPERATIONS 
+
+WEB DESKTOP MOBILE KIOSK 
+
+OPERATIONS PLATFORM
+
+### DestrierOS
+
+Web platform live and accepting clients. Ship-ready kiosks and in-stock telematics devices connect your field operations.
+
+[Open page](https://schardtindustries.com/destrier-os.html)
+
+PEOPLE. PROCESSES. CONNECTED. 
+
+CLIENT SOFTWARE
+
+### KWS Employee Portal
+
+Practical tools for workforce scheduling, communication, and daily operations.
+
+[Open page](https://schardtindustries.com/kws-employee.html)
+
+TECHNOLOGY WITH PURPOSE 
+
+MOBILE APPLICATION
+
+### Recovery Companion™
+
+Recovery tracking, meetings, and community support, together in a mobile app.
+
+[Open page](https://schardtindustries.com/recovery-companion.html)
+
+EVERYDAY ORGANIZATION
+
+### Simon Scheduler
+
+Shared schedules. A little less chaos.
+
+[Open page](https://schardtindustries.com/simon-scheduler.html)
+
+OPEN SOURCE / UBUNTU
+
+### Ledger Calendar
+
+A clearer view of your personal finances.
+
+[Open page](https://schardtindustries.com/ledger-calendar.html)
+
+02 / WHAT WE DO
+
+## Your workflow. Our starting point.
+
+Explore our expertise ↗
+
+[Open page](https://schardtindustries.com/services.html)
+
+01 / 
+
+### Operational software
+
+Employee portals, dashboards, and internal tools designed around how your team actually works.
+
+02 / 
+
+### Web & mobile products
+
+Connected experiences across browsers, iOS, and Android, from the first prototype to store delivery.
+
+03 / 
+
+### Architecture & integration
+
+Thoughtful system design, connected data, and scoped improvements to the tools you already use.
+
+03 / HOW WE WORK
+
+## From the first conversation. Through the launch.
+
+Meet Schardt Industries ↗
+
+[Open page](https://schardtindustries.com/about.html)
+
+01 
+
+### Understand the work
+
+Get close to your workflows, constraints, and people. Define a focused scope and a shared direction.
+
+02 
+
+### Build with you
+
+Working software in small increments, regular checkpoints, and clear communication throughout.
+
+03 
+
+### Deliver & keep improving
+
+Deployment, onboarding, and ongoing support to help your software keep pace with your business.
+
+LET’S MAKE THE NEXT THING WORK BETTER.
+
+## Have a challenge? Let’s engineer the solution. 
+
+Start a conversation ↗
+
+[Open page](https://schardtindustries.com/contact.html)
+
+---
+
+# KWS Employee Portal
+
+The KWS Employee Portal is an internal workforce management app built by Schardt Industries for Killion & Sons Well Service. It centralizes scheduling, safety paperwork, and incident reporting for field crews and office staff. 
+
+Private, production-grade internal tool designed and maintained by Schardt Industries. 
+
+## Overview
+
+Before this project, much of Killion & Sons’ daily operations lived in a mix of paper forms, text threads, and spreadsheets. Supervisors and coordinators had to track schedules, safety documentation, and incidents across multiple disconnected channels. 
+
+The KWS Employee Portal brings these workflows into a single application with clear permissions, consistent records, and a mobile-first experience that works for both field and office staff. 
+
+## Key outcomes
+
+### Operational visibility
+
+Supervisors and office staff can see who is scheduled where, what paperwork has been completed, and where incidents have occurred without chasing down separate messages. 
+
+### Consistent safety documentation
+
+Daily paperwork, lockout/tagout forms, inspections, and other safety documents are captured in a structured, auditable format that’s easy to retrieve later. 
+
+### Streamlined incident reporting
+
+Vehicle, injury, property, and environmental incidents can be reported through guided forms that collect the right details the first time. 
+
+### Field-ready UX
+
+The app is designed for use on phones and tablets in the field, with clear forms and flows that work even in challenging operating environments. 
+
+## Core capabilities
+
+- Scheduling: Views for shifts, divisions, and job sites, supporting both field and office roles. 
+- Daily paperwork: Digital forms for JSAs, LOTO, inspections, hot work, and other safety-critical processes. 
+- Incident reporting: Structured reporting for vehicle, injury, property damage, and environmental events. 
+- Employee resources: Access to safety policies, training materials, and reference documents. 
+- Supervisor tools: Dashboards to review hours, approvals, and policy acknowledgements. 
+- Cross-platform access: Built as a mobile app with web support so it can be used in the field and from the office.  
+
+## Technical implementation
+
+The KWS Employee Portal is built as a cross-platform application using a modern stack designed for secure, internal business tools. 
+
+- Frontend: React Native with Expo for mobile, with web support for office use. 
+- Backend & data: Supabase (PostgreSQL, Row-Level Security, file storage) managing employees, schedules, incidents, and documentation. 
+- Auth & permissions: Email/password auth with role-based access and fine-grained RLS to protect sensitive data. 
+- Forms & workflows: Guided flows for incidents and safety paperwork, designed to reduce incomplete or inconsistent submissions. 
+- Deployment: Expo EAS build pipeline, deployed privately for internal company distribution with web deployment for office users.  
+
+## Role & responsibilities
+
+Schardt Industries led the project from initial concept through production deployment. Responsibilities included: 
+
+- Working with operations leadership to understand existing workflows and requirements. 
+- Designing data models and permission structures aligned with safety and reporting needs. 
+- Implementing the mobile and web application frontends. 
+- Configuring Supabase auth, storage, and Row-Level Security. 
+- Deploying and iterating based on real-world feedback from field and office users.  
+
+## Access & confidentiality
+
+The KWS Employee Portal is an internal system used by Killion & Sons Well Service and is not publicly accessible. Screenshots and live demos are available on request where appropriate and with client approval. 
+
+Back to Home
+
+[Open page](https://schardtindustries.com/index.html)
+
+Discuss a similar internal tool
+
+[Open page](https://schardtindustries.com/contact.html)
+
+---
+
+← All projects
+
+[Open page](https://schardtindustries.com/index.html#work)
+
+Available now  Free & open source  Ubuntu  
+
+# Ledger Calendar
+
+Your paydays, bills, and plans. One personal budgeting calendar.
+
+I created Ledger Calendar for personal use and released it as a free, open-source budgeting tool. It brings the timing of everyday money into view, so you can plan around what comes in, what goes out, and what you’re working toward. 
+
+View on GitHub
+
+[Open page](https://github.com/SchardtIndustries/ledger-calendar)
+
+Read the user guide
+
+[Open page](https://github.com/SchardtIndustries/ledger-calendar/blob/main/HOW_TO_USE.md)
+
+## Plan the month ahead
+
+### Paychecks & bills
+
+Track work hours, estimate pay, and see recurring bills alongside paydays.
+
+### Everyday spending
+
+Set monthly spending categories and record purchases as they happen.
+
+### Debt & savings goals
+
+Plan debt payments and follow progress toward the things you’re saving for.
+
+### Account snapshots
+
+Keep a manual history of account balances, with your records stored locally.
+
+## Runs on your computer
+
+Ledger Calendar runs on Ubuntu, opens in your browser, and stores your data in a local SQLite database. It uses Python’s standard library, with no extra packages to install. Account balances are entered manually. 
+
+## Get started
+
+- Download or clone the GitHub repository
+
+[Open page](https://github.com/SchardtIndustries/ledger-calendar)
+
+. 
+- On Ubuntu with Python 3.10 or newer, open a terminal in the project folder. 
+- Run ./run.sh to launch the app in your browser.  
+
+See the README
+
+[Open page](https://github.com/SchardtIndustries/ledger-calendar#readme)
+
+for setup options and backups. The project is released under the MIT license
+
+[Open page](https://github.com/SchardtIndustries/ledger-calendar/blob/main/LICENSE)
+
+.
+
+---
+
+# Recovery Companion™
+
+Recovery Companion™ is a mobile app designed to support people in addiction recovery with practical tools, meeting search, and community features—available on both iOS and Android. 
+
+Public production app built and maintained by Schardt Industries. 
+
+Available on: 
+
+[Open page](https://apps.apple.com/us/app/recovery-companion-si/id6754466644)
+
+[Open page](https://play.google.com/store/apps/details?id=com.schardtindustries.recoverycompanion)
+
+## Overview
+
+Recovery Companion™ is a supportive space built by someone in recovery to help people stay connected, motivated, and grounded—one day at a time. The app combines sobriety tracking, local and online meeting search, community-driven Q&A, and tools for managing cravings and stress. 
+
+Users can engage as much or as little as they want: some rely on it purely for meeting search and milestone tracking, while others use the built-in social features to ask questions, share progress, and support others. 
+
+## How the app helps
+
+### Stay connected
+
+Quickly find local or online recovery meetings across fellowships, and keep a personalized list of favorites so support is always close. 
+
+### Track progress
+
+Track sobriety milestones over time and earn meaningful in-app achievements to celebrate progress, not perfection. 
+
+### Beat cravings
+
+Use built-in tools, grounding exercises, and mini-games to help ride out cravings in a healthier way, especially when meetings or peers aren’t immediately available. 
+
+### Ask questions & get support
+
+A dedicated Q&A space lets users ask questions, share experience, and support each other in a moderated, app-native environment. 
+
+## Core features
+
+- Meetings Finder: Search across multiple fellowships with filters for location, time, and format. 
+- Sobriety Tracker: Track clean/sober time, view history, and earn in-app medals. 
+- Beat Craving tools: Guided prompts, grounding tools, and focus-building mini-games. 
+- Ask & Answer: Community Q&A with reactions, replies, and moderation tools. 
+- Profiles (optional): Users can create a profile for a more personalized experience, or use many features anonymously. 
+- Notifications: Gentle reminders for milestones, check-ins, and key app events. 
+- Supportive design: Dark/light modes, accessible typography, and mobile-first UX.  
+
+## Technical implementation
+
+Recovery Companion™ is built as a cross-platform mobile app using a modern JavaScript and cloud-native stack. Schardt Industries designed and implemented the full system end to end. 
+
+- Frontend: React Native with Expo Router for navigation, theming, and cross-platform UI. 
+- Backend & data: Supabase (PostgreSQL, Row-Level Security, file storage) for user accounts, content, and app data. 
+- Auth: Email/password authentication with secure profile storage and avatar management. 
+- Meetings data: Ingestion scripts that normalize data from multiple sources into a unified meetings database. 
+- Deployment: Expo EAS build and submit workflows for both the Apple App Store and Google Play. 
+- Observability: Logging and monitoring focused on reliability, error visibility, and safe updates.  
+
+## Role & responsibilities
+
+Recovery Companion™ is a Schardt Industries product designed, implemented, and maintained by founder Matthew Schardt. Responsibilities included: 
+
+- Product definition and feature roadmap. 
+- System architecture and data modeling. 
+- Frontend and backend implementation. 
+- App Store and Google Play deployment workflows. 
+- Privacy, terms, and support policy documentation. 
+- Ongoing maintenance, updates, and user support.  
+
+## Support, privacy, and terms
+
+For support contact details, privacy policy, and terms of use for Recovery Companion™, see: 
+
+Support, Privacy & Terms
+
+[Open page](https://schardtindustries.com/recovery_companion_policies.html)
+
+Back to Home
+
+[Open page](https://schardtindustries.com/index.html)
+
+Discuss a similar project
+
+[Open page](https://schardtindustries.com/contact.html)
+
+---
+
+# Recovery Companion™: Support, Privacy & Terms
+
+Below you’ll find the support information, privacy policy, and terms of use for the Recovery Companion™ mobile app by Schardt Industries. These policies apply to all users of the app on both iOS and Android. 
+
+## Support
+
+For help with the app, questions about your account, or to report bugs, please contact: 
+
+Email: matthewschardt@schardtindustries.com
+
+[Open page](mailto:matthewschardt@schardtindustries.com)
+
+Please include any details that may help troubleshoot the issue (device type, OS version, steps to reproduce, etc.). 
+
+## Privacy Policy
+
+Recovery Companion™ is designed to be a supportive space, and protecting your data is a priority. The app collects only the information required to provide core features, such as meeting search, sobriety tracking, optional profiles, and community interactions. 
+
+- Personal information: Email and optional profile details are stored securely in Supabase. 
+- Meeting data: Public meeting information is aggregated from external sources and does not include personal data. 
+- Sobriety tracking: Sobriety dates and relapse logs are stored privately and never shared unless you choose to share them. 
+- Community posts: Posts and replies in the “Ask” section are visible to other users but tied only to your chosen profile name. 
+- Analytics: Minimal usage data may be collected to improve reliability and app experience. 
+- Data sharing: No personal data is ever sold or shared with third-party advertisers.  
+
+You may request deletion of your account and associated data by contacting support. 
+
+## Terms of Use
+
+By using Recovery Companion™, you agree to the following terms: 
+
+- The app is not a substitute for professional treatment. It is a support tool, not medical care. 
+- You are responsible for your account and activity within the app. 
+- Community interactions must remain respectful. Harassment, hateful content, or harmful behavior is not permitted. 
+- Content moderation: Schardt Industries may remove abusive or harmful content to maintain a safe environment. 
+- Data retention: We may retain anonymized, non-personal data for improving the application. 
+- Feature availability: Features may evolve or change over time as the app continues to grow.  
+
+Continued use of the app signifies acceptance of these terms. 
+
+## Related Pages
+
+Looking for more information about Recovery Companion™? 
+
+View the app overview
+
+[Open page](https://schardtindustries.com/recovery-companion.html)
+
+Back to Home
+
+[Open page](https://schardtindustries.com/index.html)
+
+---
+
+# Services & Process
+
+Schardt Industries designs and builds custom software for teams that need more than generic off-the-shelf tools. I focus on internal tools, workforce apps, and operational software that support the way your business actually runs. 
+
+Every project combines project management discipline with hands-on engineering, from first conversation through deployment and support. 
+
+## What I build
+
+### Internal employee portals & operations tools
+
+Custom portals for scheduling, safety paperwork, incident reporting, approvals, and day-to-day operations. These tools are designed around your roles, job sites, and workflows—not someone else’s template. 
+
+### Mobile apps (iOS & Android)
+
+Cross-platform mobile apps built with a single shared codebase and deployed to both the Apple App Store and Google Play. Ideal for field teams, customers, or communities that need access on the go. 
+
+### Web apps & dashboards
+
+Browser-based tools for coordinators and leadership: live data views, admin consoles, and dashboards that bring together the information you need to run day-to-day operations. 
+
+### Architecture & technical consulting
+
+If you already have systems in place, I can help with architecture reviews, feasibility planning, and scoped feature work to extend or stabilize what you’re running today. 
+
+## How the process works
+
+### 1. Discovery & scoping
+
+We start with a focused conversation about your team, existing tools, and the problems you’re trying to solve. You’ll share examples of paperwork, spreadsheets, or systems you use today. From that, I create a written scope with proposed features and constraints. 
+
+### 2. Proposal & alignment
+
+Based on the scope, I provide a proposed approach, rough timelines, and pricing ranges. This is where we decide which features are in the first release, and which items can be deferred to later phases if needed. 
+
+### 3. Build in small, testable pieces
+
+I implement the solution in small increments with regular check-ins. You see working software early, so there are fewer surprises at the end and more chances to refine the fit to your real-world workflow. 
+
+### 4. Launch, train, and support
+
+Once we’re ready to launch, I handle deployment and provide reasonable post-launch support. The goal is to give your team a tool they can rely on—not a proof of concept that gets abandoned after a month. 
+
+## Technologies & capabilities
+
+Schardt Industries uses a modern, proven stack that balances speed of delivery with long-term maintainability. The exact tools depend on your project, but most work falls into the areas below. 
+
+### Frontend & mobile
+
+React Native with Expo for iOS and Android, plus React and semantic HTML/CSS for web experiences and internal dashboards. 
+
+### Backend & data
+
+Supabase (PostgreSQL, Row-Level Security, file storage) for application data, auth, and role-aware access to sensitive information. 
+
+### Authentication & security
+
+Email/password auth, secure profile storage, and permissions modeled around your org’s structure, including supervisor vs. employee scopes. 
+
+### Deployment & hosting
+
+Expo EAS for mobile builds and store submissions, Netlify for web deployments, and configuration geared toward stable, repeatable releases. 
+
+### Desktop utilities
+
+Electron-based desktop tools when a persistent Windows or desktop experience makes more sense than mobile or web alone. 
+
+### Tooling & workflows
+
+GitHub-based source control, environment-based configuration, and incremental delivery with regular checkpoints so you can see progress as it happens. 
+
+## What clients can expect
+
+### Clear expectations
+
+Every project begins with a shared understanding of scope, priorities, and what success looks like. No surprises and no hidden terms. 
+
+### Transparent pricing
+
+You’ll always know what you’re paying for, what’s included, and where your investment is going. I focus on value—not inflated estimates. 
+
+### Frequent communication
+
+Regular updates, check-ins, and open communication ensure steady progress and alignment. I believe strong collaboration builds better tools. 
+
+### Real-world reliability
+
+Software shouldn’t just “work”—it should make life easier. I design tools that hold up in real operational environments and genuinely improve workflows. 
+
+### User privacy & ethics
+
+I do not work with data brokers or build systems that exploit user information. Trust is built through ethical development and privacy by default. 
+
+### Long-term partnership
+
+I don’t disappear after delivery. My goal is relationship-based development: dependable support, ongoing improvements, and sustainable tools. 
+
+## Ready to talk about your project?
+
+If you have an idea for an internal tool, employee portal, or mobile app and want to explore whether it’s a good fit, the next step is a short conversation about your needs. 
+
+Request a project quote
+
+[Open page](https://schardtindustries.com/contact.html)
+
+---
+
+Web app live  Mobile app coming soon  
+
+# Simon Scheduler
+
+Simon Scheduler is a live web app for families and households that need one calm place for calendars, chores, shopping lists, and the daily handoffs that keep everyone moving. 
+
+The web experience is available now, built for desktop, tablets, and smart-home-friendly displays. Native mobile apps are next, with iOS and Android releases planned soon. 
+
+## What it helps with
+
+- A shared family calendar that keeps multiple households in sync. 
+- Chores and task boards that can be assigned to specific people. 
+- Shopping and todo lists that stay current across the household. 
+-  A wall display mode for tablets or Raspberry Pi screens mounted in the kitchen or entryway.   
+
+It is built around real household coordination: shared custody schedules, busy family routines, roommate houses, and anyone who needs less friction around the same recurring questions. 
+
+## Get Simon Scheduler updates
+
+Want access details for the web app or a heads-up when the mobile apps are ready? Share a bit about your household and I’ll reach out with the right next step.
+
+---
+
+NFC Contact Card
+
+# Matthew Schardt
+
+Founder, Schardt Industries
+
+Phone: 412 720 7144
+
+[Open page](tel:+14127207144)
+
+Email:  matthewschardt@schardtindustries.com 
+
+[Open page](mailto:matthewschardt@schardtindustries.com)
+
+Website: schardtindustries.com
+
+[Open page](https://schardtindustries.com)
+
+Add to Contacts
+
+[Open page](https://schardtindustries.com/matthew-schardt.vcf)
+
+Download vCard (.vcf) 
+
+[Open page](https://schardtindustries.com/matthew-schardt.vcf)
+
+On most iOS and Android devices, tapping "Add to Contacts" opens your contacts app import flow.

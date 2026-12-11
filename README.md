@@ -1,120 +1,66 @@
-# 🎨 CMU Portfolio Shell
+# Schardt Industries
 
-A structured, multi-page portfolio project built as part of the **HTML & CSS Lab** series.  
-This project demonstrates foundational web structure, styling, and Git workflow best practices.
+The public Schardt Industries website. A responsive, multi-page static site built with semantic HTML, CSS, and progressive JavaScript. No build step or frontend framework is required.
 
----
-
-## 📁 Project Structure
+## Preview locally
 
 ```bash
-portfolio-shell/
-│
-├── index.html
-├── about.html
-├── contact.html
-│
-├── css/
-│   └── styles.css
-│
-├── js/
-│   └── main.js
-│
-├── README.md
-└── .gitignore
+python3 -m http.server 8080
 ```
 
-Each page shares a consistent header/navigation bar, CMU-themed color palette, and responsive typography.
+Open http://localhost:8080. Form submissions require Netlify hosting; the local server previews the forms but does not process submissions.
 
----
+## Design
 
-## 🧩 Tech Overview
+The visual identity follows the Schardt Industries logo: graphite black, metallic silver, and red. `css/styles.css` contains the shared design system and responsive layouts. `js/main.js` handles mobile navigation, scroll reveals, and the footer year. Motion respects reduced-motion preferences, and content and navigation remain accessible without JavaScript.
 
-| Technology | Purpose |
-|-------------|----------|
-| **HTML5** | Semantic markup and accessible structure |
-| **CSS3** | Responsive layout and theming |
-| **Google Fonts** | Custom font pairing — *Inter* and *Playfair Display* |
-| **Git + GitHub** | Version control and remote collaboration |
-| **VS Code + Live Server** | Local preview and iteration |
+All HTML pages share the branded header and footer. Existing product links, Netlify form names, submission actions, and careers functionality are retained. Careers setup is documented in `docs/careers.md`.
 
----
+## Search and AI discovery
 
-## 🎯 Lab Progress Log
+Public pages include canonical URLs and social metadata. The homepage describes the company with Organization structured data. `sitemap.xml` lists public pages; submission confirmation pages are marked noindex.
 
-### **Level 1 – The Single Page**
+`llms.txt` follows the proposal at https://llmstxt.org/ and links to clean Markdown versions of the public pages. `llms-full.txt` collects the text in one file; `llm.txt` provides a compatibility copy of the index. `ai.txt` is an informational pointer, not an access-control standard. Crawler access remains in `robots.txt`. These discovery files do not guarantee inclusion in search or AI responses.
 
-- Created `index.html` with an `<h1>` element.
-- Verified it opens in a browser.
-
-### **Level 2 – Structured Project**
-
-- Added `css/` and `js/` subfolders.
-- Created `styles.css` and linked it in all HTML files.
-- Added project boilerplate and a consistent header layout.
-
-### **Level 3 – Multi-Page Site + Git**
-
-- Added `about.html` and `contact.html`.
-- Initialized Git repository and made first commit.
-- Ensured pages link correctly through navigation.
-
-### **Level 4 – Themed Design**
-
-- Implemented **CMU color palette** (`#C41230` primary, with accessible shades).
-- Imported **Inter** and **Playfair Display** from Google Fonts.
-- Applied consistent typography, margins, and layout spacing.
-- Committed styling updates with clear, descriptive messages.
-
-### **Level 5 – Advanced Selectors & Dev Tools Debugging**
-
-- Added pseudo-class interactivity (`:hover`, `:active`, `:not()`).
-- Intentionally introduced and resolved a spacing bug using browser DevTools.
-- Finalized theme polish and committed from `develop` branch.
-
----
-
-## 🎨 Design Theme (CMU Inspired)
-
-| Element | Color | Purpose |
-|----------|--------|----------|
-| **Primary (CMU Red)** | `#C41230` | Branding & headers |
-| **Dark Accent** | `#A50F28` / `#8C0D22` | Hover & focus states |
-| **Background** | `#F7F7F8` | Page background |
-| **Text** | `#0F172A` | High contrast readability |
-| **Muted Text** | `#5B6770` | Secondary text / captions |
-
-Typography pairing:
-
-- Headings → *Playfair Display*
-- Body → *Inter*
-
----
-
-## 🚀 Workflow Summary
-
-1. Work done on the `develop` branch.
-2. Pushed to GitHub for backup and version tracking.
-3. Merged back into `main` after successful testing.
+After changing public content, regenerate these files:
 
 ```bash
-git checkout develop
-git add .
-git commit -m "style: add advanced selectors and debug spacing issue"
-git push
-git checkout main
-git merge develop
-git push
+python3 scripts/generate-discovery.py
 ```
 
----
+## Public text-file inventory
 
-## ✅ Current Status
+| File | Purpose |
+| --- | --- |
+| `ai.txt` | Informational entry point to AI-readable content |
+| `llms.txt` | Main curated company, product, and site-information index |
+| `llm.txt` | Compatibility copy of `llms.txt` |
+| `llms-full.txt` | Combined public-page content |
+| `humans.txt` | Founder, company credits, and website details |
+| `people.txt` | Compatibility copy of `humans.txt` |
+| `robots.txt` | Crawler access and XML sitemap location |
+| `.well-known/security.txt` | Security reporting contact, following RFC 9116 |
+| `security.txt` | Root-level compatibility copy of the security contact |
+| `sitemap.txt` | Plain-text public URL list; `sitemap.xml` remains the primary sitemap |
 
-All **five lab steps** (HTML + CSS foundations) are complete!  
-The project now represents a professional, CMU-branded static portfolio shell ready for future enhancements such as responsive layouts, images, and projects sections.
+The discovery generator maintains all these files, the Markdown page copies, and the XML sitemap. Every HTML page links to the credits file using `rel="author"`. Public pages also link to the AI index and their Markdown representation.
 
----
+The security contact uses the existing company email. Review its contact details and renew its expiration **before December 1, 2027** in `scripts/generate-discovery.py`. It does not publish a bounty, response-time promise, or testing authorization.
 
-© 2025 Matthew Schardt — Schardt Industries  
-Built for **CMU HTML & CSS Project**
+References: [humans.txt convention](https://humanstxt.org/Standard.html), [security.txt / RFC 9116](https://www.rfc-editor.org/rfc/rfc9116.html), [robots.txt guidance](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
+
+## Social sharing
+
+Each public page has a branded 1200 × 630 PNG social card under `assets/social/`, with editable SVG sources. Product, company, careers, and contact links use their own headlines. Open Graph and Twitter metadata include page-specific titles, descriptions, image dimensions, and image alt text.
+
+To regenerate the cards and metadata (requires Inkscape):
+
+```bash
+python3 scripts/generate-social.py
+```
+
+Then run `python3 scripts/generate-discovery.py` if page text or descriptions changed. Social image filenames include a version suffix; increment it in the generator when replacing already-published cards. Preview images become public only after deployment.
+
+## Deployment
+
+GitHub pushes trigger deployment. Keep review changes local until deployment is explicitly authorized. Do not push as part of local design work.

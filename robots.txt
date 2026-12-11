@@ -1,4 +1,9 @@
+# Public website crawling is permitted.
 User-agent: *
 Allow: /
 
 Sitemap: https://schardtindustries.com/sitemap.xml
+
+# AI content index: https://schardtindustries.com/llms.txt
+# People and credits: https://schardtindustries.com/humans.txt
+# Security contact: https://schardtindustries.com/.well-known/security.txt

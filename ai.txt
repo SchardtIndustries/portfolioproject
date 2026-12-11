@@ -1,0 +1,13 @@
+# Schardt Industries — AI discovery
+
+This file provides informational discovery links. It does not define crawler access or licensing terms.
+
+Website: https://schardtindustries.com/
+Company and content index: https://schardtindustries.com/llms.txt
+Expanded text: https://schardtindustries.com/llms-full.txt
+Crawler directives: https://schardtindustries.com/robots.txt
+Sitemap: https://schardtindustries.com/sitemap.xml
+People and credits: https://schardtindustries.com/humans.txt
+Security contact: https://schardtindustries.com/.well-known/security.txt
+
+Contact: matthewschardt@schardtindustries.com

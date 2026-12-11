@@ -1,0 +1,31 @@
+# Schardt Industries
+
+> Schardt Industries designs and develops custom operational software, internal tools, web platforms, and mobile applications. Founded by Matthew Schardt.
+
+Base URL: https://schardtindustries.com/
+
+Contact: matthewschardt@schardtindustries.com | +1 412 720 7144.
+Project scope, pricing, and timelines are established through direct consultation. Product platforms and release status vary; consult the individual product pages for current details.
+
+## Company and services
+- [About — Schardt Industries](https://schardtindustries.com/about.md): Meet Schardt Industries and founder Matthew Schardt, building DestrierOS, mobile apps, and free open-source tools with privacy by default.
+- [Careers — Schardt Industries](https://schardtindustries.com/careers.md): Explore open positions with Schardt Industries and DestrierOS. Search opportunities, view job details, and apply online with your résumé.
+- [Request a Quote — Schardt Industries](https://schardtindustries.com/contact.md): Request a project quote from Schardt Industries for custom internal tools, employee portals, and mobile apps.
+- [Schardt Industries — Software Built for Real Work](https://schardtindustries.com/index.md): Schardt Industries designs and builds custom internal tools and apps for teams that need real-world, operational software.
+- [Services & Process — Schardt Industries](https://schardtindustries.com/services.md): Custom internal tools, employee portals, and mobile apps from Schardt Industries, plus an overview of how projects work from first contact to deployment.
+- [Save Contact — Matthew Schardt](https://schardtindustries.com/tap.md): Save Matthew Schardt from Schardt Industries to your contacts on iOS or Android.
+
+## Products and client tools
+- [DestrierOS — Schardt Industries](https://schardtindustries.com/destrier-os.md): DestrierOS by Schardt Industries connects field operations, CRM, fleet, workforce, inventory, finance, and documents across a live web platform accepting clients, ship-ready kiosks, and in-stock telematics devices. Mobile and desktop are in internal alpha UAT.
+- [KWS Employee Portal — Schardt Industries](https://schardtindustries.com/kws-employee.md): The KWS Employee Portal is an internal workforce management app built by Schardt Industries for Killion & Sons Well Service, streamlining scheduling, safety paperwork, and incident reporting.
+- [Ledger Calendar — Schardt Industries](https://schardtindustries.com/ledger-calendar.md): Ledger Calendar is a free, open-source personal budgeting tool by Matthew Schardt. Plan paychecks, bills, spending, debt, and savings locally on Ubuntu.
+- [Recovery Companion™ — Schardt Industries](https://schardtindustries.com/recovery-companion.md): Recovery Companion™ is a mobile app by Schardt Industries that supports people in addiction recovery with meeting search, sobriety tracking, tools, and community.
+- [Recovery Companion™ — Privacy, Terms & Support](https://schardtindustries.com/recovery_companion_policies.md): Support resources, privacy policy, and terms of use for the Recovery Companion™ mobile app by Schardt Industries.
+- [Simon Scheduler — Schardt Industries](https://schardtindustries.com/simon-scheduler.md): Simon Scheduler is a live web app for family scheduling, shared chores, and household coordination, with mobile apps coming soon.
+
+## Site information
+- [People and credits](https://schardtindustries.com/humans.txt): Company founder, public contact details, and website technologies.
+- [AI discovery](https://schardtindustries.com/ai.txt): Pointers to the machine-readable site content.
+- [Crawler directives](https://schardtindustries.com/robots.txt): Public crawling configuration and sitemap location.
+- [Security contact](https://schardtindustries.com/.well-known/security.txt): Where to report a security concern.
+- [XML sitemap](https://schardtindustries.com/sitemap.xml): Public website URLs.
